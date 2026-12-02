@@ -9,7 +9,7 @@ I am a lifelong learner, and I like to do some of everything. That's why my past
 Lately I've been learning a lot about AI. Claude Code, OpenCode, Codex, depending on when you ask or if you ask me about work vs personal. I also spend time testing every new powerful model the second that arrives, also going deep into the concepts, like how to build and train my own LLM, what's the transformer architecture, and more.
 
 I like:
-- 🏃🏼‍♂️‍➡️ Running long distances (2x Marathon 🥇, 3x Half Marathon 🥈, 2x 5k 🎖️)
+- 🏃🏼‍♂️‍➡️ Running long distances (2x Marathon 🥇, 4x Half Marathon 🥈, 1x 10k 🎖️, 3x 5k 🎖️)
 - 🗺 Traveling ( 🇭🇺 🇵🇱 🇨🇿 🇩🇪 🇳🇱 🇵🇦 🇲🇽 🇫🇷 🇺🇸 🇬🇹 🇸🇻 🇳🇮 🇨🇷)
 - ♞ Playing chess
 - 🥘 Cooking
