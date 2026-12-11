@@ -56,7 +56,7 @@ And I'm also learning:
 [<img align="left" alt="Bash" width="26px" src="https://cdn.simpleicons.org/gnubash/4EAA25" />][linkedin]
 [<img align="left" alt="React" width="26px" src="https://img.icons8.com/color/344/react-native.png" />][linkedin]
 [<img align="left" alt="Next.js" width="26px" src="https://cdn.simpleicons.org/nextdotjs/888888" />][linkedin]
-[<picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/helm/ffffff" /><img align="left" alt="Helm" width="26px" src="https://cdn.simpleicons.org/helm/0F1689" /></picture>][linkedin]
+[<img align="left" alt="Helm" width="26px" src="https://cdn.simpleicons.org/helm/326CE5" />][linkedin]
 [<img align="left" alt="GitHub Actions" width="26px" src="https://cdn.simpleicons.org/githubactions/2088FF" />][linkedin]
 [<img align="left" alt="ArgoCD" width="26px" src="https://cdn.simpleicons.org/argo/EF7B4D" />][linkedin]
 [<img align="left" alt="Prometheus" width="26px" src="https://cdn.simpleicons.org/prometheus/E6522C" />][linkedin]
