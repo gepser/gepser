@@ -33,36 +33,61 @@ And I'm also learning:
 [paypal]: https://www.paypal.com
 [goodreads]: https://www.goodreads.com/user/show/54539923-gepser-hoil
 [servant]: https://en.wikipedia.org/wiki/Servant_leadership
+[claude]: https://claude.com
+[codex]: https://openai.com/codex
+[opencode]: https://opencode.ai
+[kubernetes]: https://kubernetes.io
+[docker]: https://www.docker.com
+[terraform]: https://developer.hashicorp.com/terraform
+[ruby]: https://www.ruby-lang.org
+[go]: https://go.dev
+[javascript]: https://developer.mozilla.org/en-US/docs/Web/JavaScript
+[gcp]: https://cloud.google.com
+[aws]: https://aws.amazon.com
+[postgresql]: https://www.postgresql.org
+[mysql]: https://www.mysql.com
+[typescript]: https://www.typescriptlang.org
+[python]: https://www.python.org
+[bash]: https://www.gnu.org/software/bash/
+[react]: https://react.dev
+[nextjs]: https://nextjs.org
+[helm]: https://helm.sh
+[github-actions]: https://github.com/features/actions
+[argocd]: https://argoproj.github.io/cd/
+[prometheus]: https://prometheus.io
+[grafana]: https://grafana.com
+[n8n]: https://n8n.io
+[mcp]: https://modelcontextprotocol.io
 
 <br />
 
 ### Languages and Tools:
 
-[<img align="left" alt="Claude" width="26px" src="https://img.icons8.com/fluency/344/claude-ai.png" />][linkedin]
-[<img align="left" alt="Codex" width="26px" src="https://img.icons8.com/color/344/chatgpt.png" />][linkedin]
-[<img align="left" alt="OpenCode" width="26px" src="https://opencode.ai/favicon.svg" />][linkedin]
-[<img align="left" alt="Kubernetes" width="26px" src="https://img.icons8.com/color/344/kubernetes.png" />][linkedin]
-[<img align="left" alt="Docker" width="26px" src="https://img.icons8.com/fluency/344/docker.png" />][linkedin]
-[<img align="left" alt="Terraform" width="26px" src="https://img.icons8.com/color/344/terraform.png" />][linkedin]
-[<img align="left" alt="Ruby" width="26px" src="https://img.icons8.com/fluency/344/ruby-programming-language.png" />][linkedin]
-[<img align="left" alt="Go" width="26px" src="https://img.icons8.com/color/344/golang.png" />][linkedin]
-[<img align="left" alt="JavaScript" width="26px" src="https://img.icons8.com/color/344/javascript--v1.png" />][linkedin]
-[<img align="left" alt="GCP" width="26px" src="https://img.icons8.com/color/344/google-cloud.png" />][linkedin]
-[<img align="left" alt="AWS" width="26px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-plain.svg" />][linkedin]
-[<img align="left" alt="PostgreSQL" width="26px" src="https://img.icons8.com/color/344/postgreesql.png" />][linkedin]
-[<img align="left" alt="MySQL" width="26px" src="https://img.icons8.com/color/344/mysql.png" />][linkedin]
-[<img align="left" alt="TypeScript" width="26px" src="https://img.icons8.com/color/344/typescript.png" />][linkedin]
-[<img align="left" alt="Python" width="26px" src="https://img.icons8.com/color/344/python--v1.png" />][linkedin]
-[<img align="left" alt="Bash" width="26px" src="https://cdn.simpleicons.org/gnubash/4EAA25" />][linkedin]
-[<img align="left" alt="React" width="26px" src="https://img.icons8.com/color/344/react-native.png" />][linkedin]
-[<img align="left" alt="Next.js" width="26px" src="https://cdn.simpleicons.org/nextdotjs/888888" />][linkedin]
-[<img align="left" alt="Helm" width="26px" src="https://cdn.simpleicons.org/helm/326CE5" />][linkedin]
-[<img align="left" alt="GitHub Actions" width="26px" src="https://cdn.simpleicons.org/githubactions/2088FF" />][linkedin]
-[<img align="left" alt="ArgoCD" width="26px" src="https://cdn.simpleicons.org/argo/EF7B4D" />][linkedin]
-[<img align="left" alt="Prometheus" width="26px" src="https://cdn.simpleicons.org/prometheus/E6522C" />][linkedin]
-[<img align="left" alt="Grafana" width="26px" src="https://cdn.simpleicons.org/grafana/F46800" />][linkedin]
-[<img align="left" alt="n8n" width="26px" src="https://cdn.simpleicons.org/n8n/EA4B71" />][linkedin]
-[<picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/modelcontextprotocol/ffffff" /><img align="left" alt="MCP" width="26px" src="https://cdn.simpleicons.org/modelcontextprotocol/000000" /></picture>][linkedin]
+[<img align="left" alt="Claude" width="26px" src="https://img.icons8.com/fluency/344/claude-ai.png" />][claude]
+[<img align="left" alt="Codex" width="26px" src="https://img.icons8.com/color/344/chatgpt.png" />][codex]
+[<img align="left" alt="OpenCode" width="26px" src="https://opencode.ai/favicon.svg" />][opencode]
+[<img align="left" alt="Kubernetes" width="26px" src="https://img.icons8.com/color/344/kubernetes.png" />][kubernetes]
+[<img align="left" alt="Docker" width="26px" src="https://img.icons8.com/fluency/344/docker.png" />][docker]
+[<img align="left" alt="Terraform" width="26px" src="https://img.icons8.com/color/344/terraform.png" />][terraform]
+[<img align="left" alt="Ruby" width="26px" src="https://img.icons8.com/fluency/344/ruby-programming-language.png" />][ruby]
+[<img align="left" alt="Go" width="26px" src="https://img.icons8.com/color/344/golang.png" />][go]
+[<img align="left" alt="JavaScript" width="26px" src="https://img.icons8.com/color/344/javascript--v1.png" />][javascript]
+[<img align="left" alt="GCP" width="26px" src="https://img.icons8.com/color/344/google-cloud.png" />][gcp]
+[<img align="left" alt="AWS" width="26px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-plain.svg" />][aws]
+[<img align="left" alt="PostgreSQL" width="26px" src="https://img.icons8.com/color/344/postgreesql.png" />][postgresql]
+[<img align="left" alt="MySQL" width="26px" src="https://img.icons8.com/color/344/mysql.png" />][mysql]
+[<img align="left" alt="TypeScript" width="26px" src="https://img.icons8.com/color/344/typescript.png" />][typescript]
+[<img align="left" alt="Python" width="26px" src="https://img.icons8.com/color/344/python--v1.png" />][python]
+[<img align="left" alt="Bash" width="26px" src="https://cdn.simpleicons.org/gnubash/4EAA25" />][bash]
+[<img align="left" alt="React" width="26px" src="https://img.icons8.com/color/344/react-native.png" />][react]
+[<img align="left" alt="Next.js" width="26px" src="https://cdn.simpleicons.org/nextdotjs/888888" />][nextjs]
+[<img align="left" alt="Helm" width="26px" src="https://cdn.simpleicons.org/helm/326CE5" />][helm]
+[<img align="left" alt="GitHub Actions" width="26px" src="https://cdn.simpleicons.org/githubactions/2088FF" />][github-actions]
+[<img align="left" alt="ArgoCD" width="26px" src="https://cdn.simpleicons.org/argo/EF7B4D" />][argocd]
+[<img align="left" alt="Prometheus" width="26px" src="https://cdn.simpleicons.org/prometheus/E6522C" />][prometheus]
+[<img align="left" alt="Grafana" width="26px" src="https://cdn.simpleicons.org/grafana/F46800" />][grafana]
+[<img align="left" alt="n8n" width="26px" src="https://cdn.simpleicons.org/n8n/EA4B71" />][n8n]
+[<picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/modelcontextprotocol/ffffff" /><img align="left" alt="MCP" width="26px" src="https://cdn.simpleicons.org/modelcontextprotocol/000000" /></picture>][mcp]
 
 
 <br />
