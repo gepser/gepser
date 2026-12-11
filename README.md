@@ -38,6 +38,9 @@ And I'm also learning:
 
 ### Languages and Tools:
 
+[<img align="left" alt="Claude" width="26px" src="https://img.icons8.com/fluency/344/claude-ai.png" />][linkedin]
+[<img align="left" alt="Codex" width="26px" src="https://img.icons8.com/color/344/chatgpt.png" />][linkedin]
+[<img align="left" alt="OpenCode" width="26px" src="https://opencode.ai/favicon.svg" />][linkedin]
 [<img align="left" alt="Kubernetes" width="26px" src="https://img.icons8.com/color/344/kubernetes.png" />][linkedin]
 [<img align="left" alt="Docker" width="26px" src="https://img.icons8.com/fluency/344/docker.png" />][linkedin]
 [<img align="left" alt="Terraform" width="26px" src="https://img.icons8.com/color/344/terraform.png" />][linkedin]
