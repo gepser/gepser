@@ -51,11 +51,25 @@ And I'm also learning:
 [<img align="left" alt="AWS" width="26px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-plain.svg" />][linkedin]
 [<img align="left" alt="PostgreSQL" width="26px" src="https://img.icons8.com/color/344/postgreesql.png" />][linkedin]
 [<img align="left" alt="MySQL" width="26px" src="https://cdn.simpleicons.org/mysql/4479A1" />][linkedin]
+[<img align="left" alt="TypeScript" width="26px" src="https://img.icons8.com/color/344/typescript.png" />][linkedin]
+[<img align="left" alt="Python" width="26px" src="https://img.icons8.com/color/344/python--v1.png" />][linkedin]
+[<img align="left" alt="Bash" width="26px" src="https://cdn.simpleicons.org/gnubash/4EAA25" />][linkedin]
+[<img align="left" alt="React" width="26px" src="https://img.icons8.com/color/344/react-native.png" />][linkedin]
+[<img align="left" alt="Next.js" width="26px" src="https://cdn.simpleicons.org/nextdotjs/ffffff" />][linkedin]
+[<img align="left" alt="Helm" width="26px" src="https://cdn.simpleicons.org/helm/ffffff" />][linkedin]
+[<img align="left" alt="GitHub Actions" width="26px" src="https://cdn.simpleicons.org/githubactions/2088FF" />][linkedin]
+[<img align="left" alt="ArgoCD" width="26px" src="https://cdn.simpleicons.org/argo/EF7B4D" />][linkedin]
+[<img align="left" alt="Prometheus" width="26px" src="https://cdn.simpleicons.org/prometheus/E6522C" />][linkedin]
+[<img align="left" alt="Grafana" width="26px" src="https://cdn.simpleicons.org/grafana/F46800" />][linkedin]
+[<img align="left" alt="n8n" width="26px" src="https://cdn.simpleicons.org/n8n/EA4B71" />][linkedin]
+[<img align="left" alt="MCP" width="26px" src="https://cdn.simpleicons.org/modelcontextprotocol/ffffff" />][linkedin]
 
 
 <br />
+<br />
 
 ---
+
 
 > [!NOTE]
 > This section was when the whole Stack Exchange was cool, before AI.
