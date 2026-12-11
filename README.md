@@ -48,7 +48,7 @@ And I'm also learning:
 [<img align="left" alt="Go" width="26px" src="https://img.icons8.com/color/344/golang.png" />][linkedin]
 [<img align="left" alt="JavaScript" width="26px" src="https://img.icons8.com/color/344/javascript--v1.png" />][linkedin]
 [<img align="left" alt="GCP" width="26px" src="https://img.icons8.com/color/344/google-cloud.png" />][linkedin]
-[<img align="left" alt="AWS" width="26px" src="https://img.icons8.com/color/344/amazon-web-services.png" />][linkedin]
+[<img align="left" alt="AWS" width="26px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-plain.svg" />][linkedin]
 [<img align="left" alt="PostgreSQL" width="26px" src="https://img.icons8.com/color/344/postgreesql.png" />][linkedin]
 [<img align="left" alt="MySQL" width="26px" src="https://cdn.simpleicons.org/mysql/4479A1" />][linkedin]
 
