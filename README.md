@@ -58,6 +58,8 @@ And I'm also learning:
 [grafana]: https://grafana.com
 [n8n]: https://n8n.io
 [mcp]: https://modelcontextprotocol.io
+[gemini]: https://gemini.google.com
+[github-copilot]: https://github.com/features/copilot
 
 <br />
 
@@ -66,6 +68,8 @@ And I'm also learning:
 [<img align="left" alt="Claude" width="26px" src="https://img.icons8.com/fluency/344/claude-ai.png" />][claude]
 [<img align="left" alt="Codex" width="26px" src="https://img.icons8.com/color/344/chatgpt.png" />][codex]
 [<img align="left" alt="OpenCode" width="26px" src="https://opencode.ai/favicon.svg" />][opencode]
+[<img align="left" alt="Gemini" width="26px" src="https://img.icons8.com/fluency/344/gemini-ai.png" />][gemini]
+[<img align="left" alt="GitHub Copilot" width="26px" src="https://img.icons8.com/fluency/344/github-copilot.png" />][github-copilot]
 [<img align="left" alt="Kubernetes" width="26px" src="https://img.icons8.com/color/344/kubernetes.png" />][kubernetes]
 [<img align="left" alt="Docker" width="26px" src="https://img.icons8.com/fluency/344/docker.png" />][docker]
 [<img align="left" alt="Terraform" width="26px" src="https://img.icons8.com/color/344/terraform.png" />][terraform]
